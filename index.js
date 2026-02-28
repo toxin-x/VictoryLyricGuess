@@ -23,19 +23,13 @@ function song(name, verses) {
                     </audio>
                     <div>
                         <div class="textrow">
-                            <textarea id="${value}_1" name="${value}_1">
-
-                    </textarea>
+                            <textarea id="${value}_1" name="${value}_1"></textarea>
                         </div>
                         <div class="textrow">
-                            <textarea id="${value}_2" name="${value}_2">
-
-                    </textarea>
+                            <textarea id="${value}_2" name="${value}_2"></textarea>
                         </div>
                         <div class="textrow">
-                            <textarea id="${value}_3" name="${value}_3">
-
-                    </textarea>
+                            <textarea id="${value}_3" name="${value}_3"></textarea>
                         </div>
                     </div>
                 </div>
