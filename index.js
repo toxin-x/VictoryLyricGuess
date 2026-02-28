@@ -61,6 +61,7 @@ song(
 song(
     "Fire Away",
     {
+        "Pre-Chorus": "fa_pc",
         "Chorus": "fa_c",
         "Verse 1": "fa_v1",
         "Verse 2": "fa_v2"
